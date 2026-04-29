@@ -1,0 +1,22 @@
+[
+    {
+        "stock": "TSLA",
+        "qty": 12,
+        "price": 1200.0
+    },
+    {
+        "stock": "TCS.NS",
+        "qty": 50,
+        "price": 1300.0
+    },
+    {
+        "stock": "TSLA",
+        "qty": 12,
+        "price": 1000.0
+    },
+    {
+        "stock": "RELIANCE.NS",
+        "qty": 56,
+        "price": 3000.0
+    }
+]
